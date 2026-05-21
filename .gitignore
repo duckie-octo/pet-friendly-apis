@@ -43,3 +43,6 @@ dist-ssr
 # Local DB
 *.db
 fallback.db
+init_db_2.sql
+init_db_3.sql
+travel_bookings.db
